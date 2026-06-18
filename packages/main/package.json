@@ -1,0 +1,16 @@
+{
+  "name": "@mern-studio-ai/main",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsc -w",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "electron-updater": "^6.1.7",
+    "get-port": "^7.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2"
+  }
+}

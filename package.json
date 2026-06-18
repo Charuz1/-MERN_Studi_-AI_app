@@ -1,0 +1,21 @@
+{
+  "name": "mern-studio-ai",
+  "version": "1.0.0",
+  "description": "MERN Studio AI - IDE for MERN stack",
+  "main": "packages/main/dist/index.js",
+  "scripts": {
+    "dev": "npm run dev --workspaces",
+    "start": "electron .",
+    "build": "npm run build --workspaces",
+    "package": "electron-builder build --win --dir"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1",
+    "electron-packager": "^17.1.2",
+    "typescript": "^5.2.2"
+  }
+}
